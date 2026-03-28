@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letters to the Universe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Write it into the Universe</h1>
+            <p class="subtitle">A safe space for your thoughts.</p>
+        </header>
+
+        <main>
+            <button id="get-prompt-btn" class="primary-btn">Give me a prompt</button>
+
+            <div id="journal-section" class="hidden">
+                <p id="prompt-display" class="prompt-text"></p>
+                <div id="paper-wrapper">
+                    <div class="flap left-flap"></div>
+                    <div class="flap right-flap"></div>
+                    <div class="flap top-flap"></div>
+                    <div class="flap bottom-flap"></div>
+                    <textarea id="journal-input" placeholder="Start writing..."></textarea>
+                </div>
+                <div class="actions">
+                    <button id="send-btn" class="secondary-btn">Send it to the universe</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
